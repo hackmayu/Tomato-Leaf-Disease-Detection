@@ -1,0 +1,6 @@
+Model,Total Parameters,Trainable Parameters,Model Size (MB),Estimated Forward/Backward (MB)
+CNN,26085130,26085130,99.51,45.94
+ResNet50,24562250,24562250,93.7,169.59
+DenseNet121,7483786,7483786,28.55,172.17
+EfficientNetB0,4668550,4668550,17.81,102.88
+Vision Transformer,85806346,85806346,218.6,99.26

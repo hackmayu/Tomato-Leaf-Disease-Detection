@@ -1,0 +1,53 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+tomato_env/
+
+# Anaconda
+.conda/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ==========================
+# DATASET (DO NOT UPLOAD)
+# ==========================
+dataset/
+datasets/
+
+
+# ==========================
+# TRAINED MODELS
+# ==========================
+*.pth
+*.pt
+*.ckpt
+*.npz
+# ==========================
+# LARGE GENERATED FILES
+# ==========================
+*.h5
+*.onnx
+
+# ==========================
+# LOGS
+# ==========================
+*.log
